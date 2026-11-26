@@ -44,6 +44,8 @@ REPO_OWNER: DIN-ORG-ELLER-ANVÄNDARE
 REPO_NAME: DITT-REPO
 ```
 
+Varför två värden? Ett reponamn är bara unikt tillsammans med ägaren, eftersom många konton kan ha ett repo som heter `min-app`. GitHub kräver därför både ägare (`REPO_OWNER`) och reponamn (`REPO_NAME`) för att veta exakt var issuet ska skapas. Båda finns i repots adress: `github.com/<REPO_OWNER>/<REPO_NAME>`. Ägaren är den organisation eller det konto som repot ligger under.
+
 Exempel för `https://github.com/IvyTechSE/min-app`:
 
 ```
