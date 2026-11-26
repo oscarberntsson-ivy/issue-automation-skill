@@ -1,6 +1,6 @@
 # skapa-issue-fran-mall
 
-En Claude-skill som hjälper personer som inte är vana vid git att skapa GitHub-issues. Claude ställer enkla frågor på svenska, fyller i repots egen issue-mall, visar en förhandsvisning och skapar issuet via GitHub MCP när användaren godkänt. Användaren får ett kort tack som svar.
+En skill (Agent Skills-format, för Claude, GitHub Copilot m.fl.) som hjälper personer som inte är vana vid git att skapa GitHub-issues. Claude ställer enkla frågor på svenska, fyller i repots egen issue-mall, visar en förhandsvisning och skapar issuet via GitHub MCP när användaren godkänt. Användaren får ett kort tack som svar.
 
 ## Vad skillen gör
 
@@ -77,6 +77,28 @@ cp -r skapa-issue-fran-mall ~/.claude/skills/
 mkdir -p .claude/skills
 cp -r skapa-issue-fran-mall .claude/skills/
 ```
+
+**I GitHub Copilot (och andra agenter som stöder Agent Skills):**
+
+Skillen följer den öppna standarden Agent Skills (en mapp med `SKILL.md`), så samma mapp fungerar utan ändringar. Copilot hittar skills i `.github/skills/` och `.claude/skills/` i ett repo, eller i `~/.copilot/skills/` för personliga skills:
+
+```bash
+# Per projekt (checkas in i repot)
+mkdir -p .github/skills
+cp -r skapa-issue-fran-mall .github/skills/
+
+# Eller personligt, för alla projekt
+mkdir -p ~/.copilot/skills
+cp -r skapa-issue-fran-mall ~/.copilot/skills/
+```
+
+Skills stöds i Copilot CLI, Copilot cloud agent och agentläget i VS Code, Visual Studio och JetBrains (stödet beror på version). Kontrollera i Copilot CLI med `/skills info skapa-issue-fran-mall`.
+
+Att tänka på med Copilot:
+
+- GitHub MCP eller Copilots inbyggda GitHub-verktyg måste vara aktiverade. Verktygsnamnen kan skilja sig från exemplen i skillen, men agenten använder de som gör motsvarande sak.
+- Skillen bygger på en dialog med en fråga i taget och ett godkännande före skapande. Det fungerar bäst i chatten i Copilot CLI eller IDE, inte i Copilot cloud agent som arbetar självständigt.
+- Repot (`REPO_OWNER`/`REPO_NAME`) sätts på samma sätt som i steg 2.
 
 ### 4. Lägg upp issue-mallar i repot
 

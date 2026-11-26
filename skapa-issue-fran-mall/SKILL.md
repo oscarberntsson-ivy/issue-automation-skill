@@ -31,9 +31,9 @@ REPO_NAME: DITT-REPO
 - Mallen i repot är facit. Behåll dess rubriker, ordning, checkboxar och förvalda etiketter.
 - Nämn inte verktygsnamn eller tekniska fel i detalj för användaren – förklara kort och i klartext.
 
-## Steg 0 – Kontrollera GitHub MCP
+## Steg 0 – Kontrollera GitHub-verktygen
 
-Se efter att GitHub MCP-verktygen finns (ladda dem via ToolSearch om de är uppskjutna). Saknas de: säg att GitHub-kopplingen behöver anslutas och föreslå den (SearchMcpRegistry → SuggestConnectors). Fortsätt inte förrän kopplingen finns.
+Se efter att du har verktyg för att läsa filer i ett GitHub-repo, söka bland issues och skapa issues (GitHub MCP eller motsvarande inbyggda GitHub-verktyg). Verktygsnamnen nedan (`get_file_contents`, `search_issues`, `create_issue`, `add_issue_comment`) är exempel – använd de verktyg i din miljö som gör samma sak. Saknas de: säg kort att GitHub-kopplingen behöver anslutas av en administratör och avbryt. Fortsätt inte förrän verktygen finns.
 
 ## Steg 1 – Hitta mallarna
 
