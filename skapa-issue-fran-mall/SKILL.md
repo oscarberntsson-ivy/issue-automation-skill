@@ -16,13 +16,13 @@ All kontakt med GitHub sker via **GitHub MCP-servern** (verktyg som `get_file_co
 Skillen skapar alltid issues i ett och samma repo. Det sätts en gång när skillen installeras, genom att ersätta de två värdena nedan:
 
 ```
-REPO_OWNER: DIN-ORG-ELLER-ANVÄNDARE
-REPO_NAME: DITT-REPO
+REPO_OWNER: SproutTechnology
+REPO_NAME: sourcer
 ```
 
 - Använd alltid dessa värden som `owner` och `repo` i alla anrop mot GitHub.
 - Fråga aldrig användaren vilket repo det gäller och sök inte efter andra repon.
-- Står värdena fortfarande kvar som `DIN-ORG-ELLER-ANVÄNDARE` / `DITT-REPO` är skillen inte konfigurerad: säg kort att skillen inte är färdiginstallerad och att en administratör behöver ange repot, och avbryt.
+- Står värdena någon gång som `DIN-ORG-ELLER-ANVÄNDARE` / `DITT-REPO` (platshållarna) är skillen inte konfigurerad: säg kort att skillen inte är färdiginstallerad och att en administratör behöver ange repot, och avbryt.
 
 ## Grundregler
 

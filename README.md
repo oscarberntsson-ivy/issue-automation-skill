@@ -55,7 +55,9 @@ REPO_NAME: min-app
 
 Skillen triggas av ärenden som gäller applikationen **sourcer** (se `description` överst i `SKILL.md`). Ska den användas för en annan applikation, byt namnet i `description` och i inledningen av `SKILL.md`.
 
-Om värdena lämnas orörda svarar skillen att den inte är färdiginstallerad och skapar inget issue.
+Skillen i det här repot är redan inställd på `SproutTechnology/sourcer`. Ändra värdena bara om den ska användas för ett annat repo.
+
+Om värdena ersätts med platshållarna `DIN-ORG-ELLER-ANVÄNDARE` / `DITT-REPO` svarar skillen att den inte är färdiginstallerad och skapar inget issue.
 
 ### 3. Installera skillen
 
