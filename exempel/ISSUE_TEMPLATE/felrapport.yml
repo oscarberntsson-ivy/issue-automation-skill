@@ -1,0 +1,40 @@
+name: Felrapport
+description: Något fungerar inte som det ska
+title: "[Fel]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: vad-hande
+    attributes:
+      label: Vad hände?
+      description: Beskriv felet med dina egna ord.
+    validations:
+      required: true
+  - type: textarea
+    id: steg
+    attributes:
+      label: Vad gjorde du innan det blev fel?
+      description: Steg för steg, om du kan.
+    validations:
+      required: true
+  - type: textarea
+    id: forvantat
+    attributes:
+      label: Vad hade du väntat dig skulle hända?
+    validations:
+      required: true
+  - type: dropdown
+    id: allvarlighet
+    attributes:
+      label: Hur påverkar det ditt arbete?
+      options:
+        - Jag kan inte arbeta alls
+        - Jag kan arbeta men det är besvärligt
+        - Det är bara ett litet problem
+    validations:
+      required: true
+  - type: input
+    id: miljo
+    attributes:
+      label: Dator och webbläsare
+      description: T.ex. "Windows, Chrome" eller "iPhone, Safari".

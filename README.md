@@ -112,6 +112,15 @@ Skillen använder mallarna som redan finns i repot, t.ex.:
     └── onskemal.md
 ```
 
+I mappen [`exempel/ISSUE_TEMPLATE/`](exempel/ISSUE_TEMPLATE/) finns två färdiga mallar som du kan kopiera till `.github/ISSUE_TEMPLATE/` i ert repo och anpassa:
+
+| Fil | Typ | Passar för |
+|---|---|---|
+| [`felrapport.yml`](exempel/ISSUE_TEMPLATE/felrapport.yml) | Formulär (`.yml`) med obligatoriska fält och en dropdown | "Något fungerar inte som det ska" |
+| [`onskemal.md`](exempel/ISSUE_TEMPLATE/onskemal.md) | Markdown-mall (`.md`) med rubriker och checkboxar | "Jag vill ha något nytt eller förbättrat" |
+
+De visar de två malltyper som skillen hanterar. Mallarna sätter etiketterna `bug` och `enhancement`. Finns de inte i repot hoppar skillen över dem och säger det kort. Ändra eller ta bort etiketterna om ni använder andra namn.
+
 ## Användning
 
 Skriv bara vad som hänt, till exempel (ingen behöver ange repo):
@@ -127,6 +136,10 @@ Claude tar det därifrån.
 ```
 .
 ├── README.md
+├── exempel/
+│   └── ISSUE_TEMPLATE/
+│       ├── felrapport.yml
+│       └── onskemal.md
 └── skapa-issue-fran-mall/
     └── SKILL.md
 ```
