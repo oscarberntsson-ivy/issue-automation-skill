@@ -4,7 +4,7 @@ En Claude-skill som hjälper personer som inte är vana vid git att skapa GitHub
 
 ## Vad skillen gör
 
-1. Hittar rätt repo utifrån användarens beskrivning.
+1. Använder det repo som sattes vid installation. Användaren behöver aldrig ange eller veta vilket det är.
 2. Läser repots issue-mallar (`.github/ISSUE_TEMPLATE/`, även `.yml`-formulär). Saknar repot mallar används organisationens `.github`-repo.
 3. Låter användaren välja typ av ärende med vardagliga ord (t.ex. "något fungerar inte" eller "jag vill ha något nytt").
 4. Ställer en fråga i taget utifrån mallens fält. Hittar aldrig på svar.
@@ -17,6 +17,7 @@ En Claude-skill som hjälper personer som inte är vana vid git att skapa GitHub
 | Vad | Varför |
 |---|---|
 | GitHub MCP ansluten i Claude | All kontakt med GitHub går via den |
+| Repot angivet i `SKILL.md` | Skillen skapar alltid issues i ett fast repo |
 | Ett GitHub-konto per användare | Issues skapas i användarens namn |
 | Åtkomst till repot (minst läs för privata repon) | Krävs för att kunna skapa issues |
 | Issue-mallar i repot | Skillen fyller i dem (finns inga erbjuds en enkel standardmall) |
@@ -34,7 +35,25 @@ Använd hela adressen ovan (inte `/x/issues`), eftersom skillen också läser ma
 
 > GitHub Enterprise Server stöds inte av den hostade servern. Där behöver GitHub MCP-servern köras lokalt.
 
-### 2. Installera skillen
+### 2. Ange vilket repo issues ska skapas i
+
+Repot är fast och sätts en gång, innan skillen paketeras eller kopieras. Öppna `skapa-issue-fran-mall/SKILL.md` och ersätt de två värdena under rubriken **Konfiguration**:
+
+```
+REPO_OWNER: DIN-ORG-ELLER-ANVÄNDARE
+REPO_NAME: DITT-REPO
+```
+
+Exempel för `https://github.com/IvyTechSE/min-app`:
+
+```
+REPO_OWNER: IvyTechSE
+REPO_NAME: min-app
+```
+
+Om värdena lämnas orörda svarar skillen att den inte är färdiginstallerad och skapar inget issue.
+
+### 3. Installera skillen
 
 **I Claude-appen (claude.ai / desktop):**
 
@@ -57,7 +76,7 @@ mkdir -p .claude/skills
 cp -r skapa-issue-fran-mall .claude/skills/
 ```
 
-### 3. Lägg upp issue-mallar i repot
+### 4. Lägg upp issue-mallar i repot
 
 Skillen använder mallarna som redan finns i repot, t.ex.:
 
@@ -71,7 +90,7 @@ Skillen använder mallarna som redan finns i repot, t.ex.:
 
 ## Användning
 
-Skriv bara vad som hänt, till exempel:
+Skriv bara vad som hänt, till exempel (ingen behöver ange repo):
 
 - "Jag vill rapportera ett fel i fakturasystemet"
 - "Kan du skapa ett ärende om att exportknappen inte fungerar?"
