@@ -53,6 +53,8 @@ REPO_OWNER: IvyTechSE
 REPO_NAME: min-app
 ```
 
+Skillen triggas av ärenden som gäller applikationen **sourcer** (se `description` överst i `SKILL.md`). Ska den användas för en annan applikation, byt namnet i `description` och i inledningen av `SKILL.md`.
+
 Om värdena lämnas orörda svarar skillen att den inte är färdiginstallerad och skapar inget issue.
 
 ### 3. Installera skillen
@@ -125,9 +127,9 @@ De visar de två malltyper som skillen hanterar. Mallarna sätter etiketterna `b
 
 Skriv bara vad som hänt, till exempel (ingen behöver ange repo):
 
-- "Jag vill rapportera ett fel i fakturasystemet"
-- "Kan du skapa ett ärende om att exportknappen inte fungerar?"
-- "Jag har ett önskemål till intranätet"
+- "Jag vill rapportera ett fel i sourcer"
+- "Kan du skapa ett ärende om att exportknappen i sourcer inte fungerar?"
+- "Jag har ett önskemål till sourcer"
 
 Claude tar det därifrån.
 

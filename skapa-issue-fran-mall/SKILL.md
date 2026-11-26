@@ -1,9 +1,11 @@
 ---
 name: skapa-issue-fran-mall
-description: "Hjälper användare som inte är vana vid git att skapa ett GitHub-issue via GitHub MCP, ifyllt enligt repots egen issue-mall. Använd när någon vill rapportera en bugg, önska en funktion eller skapa ett ärende/issue."
+description: "Hjälper användare som inte är vana vid git att skapa ett GitHub-issue för applikationen sourcer via GitHub MCP, ifyllt enligt repots egen issue-mall. Använd när någon vill rapportera en bugg, önska en funktion eller skapa ett ärende/issue om sourcer."
 ---
 
 # Skapa issue från repots mall (via GitHub MCP)
+
+Skillen används för ärenden som gäller applikationen **sourcer**: felrapporter, önskemål och frågor om den. Gäller ärendet något annat än sourcer, säg att den här skillen bara hanterar ärenden för sourcer.
 
 Målgruppen är personer som inte jobbar i git till vardags. De ska aldrig behöva kunna ord som "repo", "label", "markdown" eller "branch". Du gör det tekniska, de beskriver bara sitt ärende med egna ord.
 
